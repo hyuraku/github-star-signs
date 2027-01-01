@@ -24,7 +24,7 @@
     "build": "tsc --noEmit && vite build"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.0",
+    "@babel/core": "^8.1.9",
     "@eslint/js": "^10.0.1",
     "@rolldown/plugin-babel": "^0.3.2",
     "@types/node": "^26.6.12",
